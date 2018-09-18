@@ -1,4 +1,4 @@
-## General Purpose
+## General Purpose
 1. Chrome
 1. Firefox
 1. Skype
@@ -17,6 +17,7 @@
 
 ## Geeks
 1. iTerm
+1. [SourceCodePro](https://github.com/powerline/fonts/tree/master/SourceCodePro)
 1. Postman
 1. github desktop
 1. atom.io
