@@ -5,8 +5,14 @@ brew install \
   ack asciinema bash bash-completion bash-git-prompt cloc \
   clojure coreutils cowsay curl dos2unix figlet findutils \
   fortune gawk gist git git-flow gnu-sed gnu-tar highlight jq \
-  lazygit leiningen lolcat markdown node ponysay python readline ruby \
+  leiningen lolcat markdown node ponysay python readline ruby \
   shellcheck thefuck tree wget
+```
+
+### lazygit
+```bash
+brew tap jesseduffield/lazygit
+brew install lazygit
 ```
 
 ## npm installs:
