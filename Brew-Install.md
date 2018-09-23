@@ -15,6 +15,9 @@ brew tap jesseduffield/lazygit
 brew install lazygit
 ```
 
+## oh-my-git?
+See https://github.com/arialdomartini/oh-my-git
+
 ## npm installs:
 
 ```bash
