@@ -1,4 +1,4 @@
-`brew install java`
+`brew cask install java`
 
 ```bash
 brew install \
