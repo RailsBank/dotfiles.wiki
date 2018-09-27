@@ -23,7 +23,10 @@ See https://github.com/arialdomartini/oh-my-git
 ```bash
 npm install --global json-2-csv
 npm install --global csv2json
+npm install -g json2csv
+
 ```
 
 * [json-2-csv](https://www.npmjs.com/package/json-2-csv)
 * [csv2json](https://www.npmjs.com/package/csv2json)
+* [json2csv](https://www.npmjs.com/package/json2csv)
