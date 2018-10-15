@@ -7,4 +7,4 @@
 1. Enable firewall to stop shit coming in SysPrefs/Security & Privacy -> Firewall (click 🔒at bottom left)
 1. Set screensaver to lock after 5 mins: SysPrefs/Desktop & Screensaver
 1. Check we require password after Screensaver is activated: SysPrefs/Security & Privacy/General `Require password`
-1. Sign-in to Apple Store using Railsbank account for installing updates, xcode pages, keynote etc.
+1. Open 'App Store' and sign-in to Apple Store using Railsbank account (`apple@railsbank.com`) for installing updates to pages/keynote etc.
