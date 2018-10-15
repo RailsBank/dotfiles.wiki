@@ -9,6 +9,7 @@
 1. Avast
 
 ## Via App Store
+1. xcode
 1. Slack
 1. enpass
 1. NordVPN
