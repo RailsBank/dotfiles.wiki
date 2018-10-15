@@ -1,9 +1,12 @@
 ## Setup Mac for user
 1. Create user account for main user (firstname). SysPrefs/Users & Groups then click 🔒at bottom left. Make an admin. Set initial password and remember this.
 1. Login as user (takes a bit of time). Skip Apple account setup.
-1. Start iTerm and `cd ~/Downloads && curl https://raw.githubusercontent.com/RailsBank/dotfiles/master/.macos -o macos`
-1. `chmod 755 ~/Downloads/macos`.
-1. execute `~/Downloads/macos` (follow the script prompts)
+1. Open this page in Chrome… (https://github.com/RailsBank/dotfiles/wiki -- step 3)
+1. Start Terminal/iTerm (Cmd-Space) and copy and paste
+    1. `cd ~/Downloads && curl https://raw.githubusercontent.com/RailsBank/dotfiles/master/.macos -o macos`
+    1. `chmod 755 ~/Downloads/macos`.
+    1. `~/Downloads/macos` (follow the script prompts)
+
 1. Install Homebrew `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 1. Update dock settings
 1. Update international settings (metric, short date, en-gb)
