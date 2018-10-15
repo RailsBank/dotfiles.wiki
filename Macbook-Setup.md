@@ -3,7 +3,7 @@
 1. Set windows name (sysprefs->network->advanced->WINS): use a spell from firstletter of main user’s firstname (Adam -> accio)
 1. Name machine something sensible - http://harrypotter.wikia.com/wiki/List_of_spells - (that’s not used -- list of names in use): SysPrefs/Sharing.
 1. Enable remote login, remote management. SysPrefs/Sharing
-1. Encrypt hard-disk (not using appleID, store passphrase in LastPass for ‘machinename’) SysPrefs/Security & Privacy -> FileVault
-1. Enable firewall to stop shit coming in SysPrefs/Security & Privacy -> Firewall
-1. Set screensaver to lock after 4 mins and require password
+1. Encrypt hard-disk (not using appleID, store passphrase in LastPass for ‘machinename’) SysPrefs/Security & Privacy -> FileVault (click 🔒at bottom left)
+1. Enable firewall to stop shit coming in SysPrefs/Security & Privacy -> Firewall (click 🔒at bottom left)
+1. Set screensaver to lock after 4 mins and require password SysPrefs/Desktop & Screensaver
 1. Sign-in to Apple Store using Railsbank account for installing updates, xcode pages, keynote etc.
