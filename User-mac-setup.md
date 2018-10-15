@@ -1,4 +1,4 @@
-# Setup Mac for user
+# Setup Mac for user
 1. Create user account for main user (firstname). Make an admin. Set initial password and remember this.
 1. Login as user (takes a bit of time). Skip Apple account setup.
 1. Start iTerm and `cd ~/Downloads && curl https://raw.githubusercontent.com/RailsBank/dotfiles/master/.macos -o macos`
