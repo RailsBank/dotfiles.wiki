@@ -5,6 +5,10 @@
 1. `chmod 755 ~/Downloads/macos`.
 1. execute `~/Downloads/macos` (follow the script prompts)
 1. Install Homebrew `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+1. Update dock settings
+1. Update international settings (metric, short date, en-gb)
+1. Set screensaver to lock after 4 mins and require password
+1. Set screen to lock by CmdL -- https://maclovin.org/blog-native/2017/high-sierra-set-a-global-shortcut-to-lock-screen
 
 ## Install Chrome etc extensions: include
 1. Ghostery (default to block new, no purple notifications, annoying things off)
