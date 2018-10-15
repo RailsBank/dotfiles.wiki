@@ -9,8 +9,8 @@
 
 1. Install Homebrew `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 1. Update dock settings SysPrefs/Dock (Switch off 'automatically hide')
-1. Update international settings (metric, short date, en-gb)
-1. Set screensaver to lock after 4 mins and require password
+1. Update international settings SysPrefs/Language & Region/Advanced (metric, short date, en-gb)
+1. Set screensaver (SysPrefs/Desktop & Screensaver) to lock after 5 mins and require password
 1. Set screen to lock by CmdL -- https://maclovin.org/blog-native/2017/high-sierra-set-a-global-shortcut-to-lock-screen
 
 ## With colleague, after they sign-in to Chrome… install these extensions chrome://extensions
