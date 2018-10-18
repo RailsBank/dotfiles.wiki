@@ -16,6 +16,9 @@ brew install lazygit
 ```
 
 ## oh-my-git?
+
+Add SourceCodePro from https://github.com/powerline/fonts/tree/master/SourceCodePro
+
 See https://github.com/arialdomartini/oh-my-git
 
 ## npm installs:
