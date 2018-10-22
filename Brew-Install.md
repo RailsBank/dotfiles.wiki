@@ -1,5 +1,12 @@
+If the machine is likely to be used by multiple people, it's easiest to create a new `Homebrew` admin user, so others can `sudo su homebrew` and `brew install` that way. We should probably maintain an aliases/wrapper script to do this (or setuid program)?
+
+Let's get installing though. First time this runs may take some time to download command line tools.
+
+## java
 `brew cask install java`
 
+
+## the rest
 ```bash
 brew install \
   ack asciinema bash bash-completion bash-git-prompt cloc \
@@ -9,7 +16,7 @@ brew install \
   shellcheck thefuck tree wget
 ```
 
-### lazygit
+## lazygit
 ```bash
 brew tap jesseduffield/lazygit
 brew install lazygit
@@ -29,7 +36,3 @@ npm install --global csv2json
 npm install -g json2csv
 
 ```
-
-* [json-2-csv](https://www.npmjs.com/package/json-2-csv)
-* [csv2json](https://www.npmjs.com/package/csv2json)
-* [json2csv](https://www.npmjs.com/package/json2csv)
