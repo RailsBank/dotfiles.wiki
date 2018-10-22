@@ -21,9 +21,7 @@
 1. [iTerm](https://www.iterm2.com/downloads.html)
 1. [Postman](https://www.getpostman.com/apps)
 1. [atom.io](https://atom.io/)
-1. [SourceCodePro](https://github.com/powerline/fonts/tree/master/SourceCodePro)
 1. [github desktop](https://desktop.github.com/)
-1. [oh-my-git](https://github.com/arialdomartini/oh-my-git) -- use for iterm setup
 
 ## Geeks
 1. virtualbox
