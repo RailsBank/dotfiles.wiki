@@ -1,4 +1,6 @@
 * Install Windows 7 Professional
+  * Normal naming convention
+  * Set first DNS server address to 172.24.91.2, second to 8.8.8.8
 * Join machine to domain (needs Windows admin user)
 * Install all updates
 * Install apps
