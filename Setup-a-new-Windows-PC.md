@@ -19,5 +19,5 @@
     * Windows 7 Admin Tools
     * Postman
 * Add printer
-    * 172.24.91.13 -- HP LaserJet M402 DNE
-    * 172.24.91.12 -- HP LaserJet MFP M281FDW
+    * 172.24.91.16 -- HP LaserJet M402 DNE
+    * 172.24.91.17 -- HP LaserJet MFP M281FDW
