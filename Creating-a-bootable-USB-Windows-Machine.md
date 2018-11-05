@@ -1,5 +1,3 @@
-Part 2. How to Create a Bootable Windows 10/8/7 USB on Mac without Bootcamp
-
 1. Download a Windows .iso file (it's in Drive/Software).
 1. Connect your USB flash drive into your Mac and you must make sure that it has 8 GB space in it.
 1. Format the USB flash drive to FAT32 by using "Disk Utility" feature. Ensure you select FAT32 and Master Boot
