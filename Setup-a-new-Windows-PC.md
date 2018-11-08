@@ -19,10 +19,12 @@ Install apps
   * Windows 7 Admin Tools
   * Microsoft Office
 
+### TO DO
+  * AntiVirus software that works with SWIFT (fails: Avast, BitDefender)
+
 ### From t'internet    
   * Chrome
   * Java (32 bits)
-  * Kaspersky Free Download
   * Atom
   * GitHub Desktop
   * LibreOffice (if not installing MS Office)
