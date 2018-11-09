@@ -1,10 +1,14 @@
-If the machine is likely to be used by multiple people, it's easiest to create a new `Homebrew` admin user, so others can `sudo su homebrew` and `brew install` that way. We should probably maintain an aliases/wrapper script to do this (or setuid program)?
+If the machine is likely to be used by multiple people, it's easiest to create a new `Homebrew` admin user, so others can `sudo su homebrew` and `brew install` that way.
+
+TODO: We should probably maintain an aliases/wrapper script to do this (or setuid program)?
 
 Let's get installing though. First time this runs may take some time to download command line tools.
 
+## become the homebrew user:
+`sudo su homebrew`
+
 ## java
 `brew cask install java`
-
 
 ## the rest
 ```bash
@@ -34,5 +38,13 @@ See https://github.com/arialdomartini/oh-my-git
 npm install --global json-2-csv
 npm install --global csv2json
 npm install -g json2csv
+```
 
+### And setup Atom as default editor
+(hat-tip: https://apple.stackexchange.com/questions/123833/replace-text-edit-as-the-default-text-editor) 
+
+```
+sudo su homebrew
+brew install duti
+duti -s com.github.atom public.plain-text all
 ```
