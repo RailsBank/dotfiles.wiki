@@ -9,6 +9,7 @@
   * Install [Service Pack 1](https://www.microsoft.com/en-gb/download/details.aspx?id=5842), then keep running Windows Update until there are no more updates to install. 
   * From network settings set first DNS server address to 172.24.91.2, second to 8.8.8.8
 * Join machine to domain (needs Windows admin user)
+  * `hogwarts.railsbank.com` (**NOT** ministry.railsbank.com)
 
 
 ## Software
