@@ -13,6 +13,7 @@
 1. Set screensaver (SysPrefs/Desktop & Screensaver) to lock after 5 mins and require password
 1. Set Nightmode SysPrefs -> Display -> Night Shift
 1. Set screen to lock by CmdL -- https://maclovin.org/blog-native/2017/high-sierra-set-a-global-shortcut-to-lock-screen
+1. Set-up global `.gitignore`: https://github.com/github/gitignore/blob/master/Global/macOS.gitignore
 
 ## With colleague, after they sign-in to Chrome… install these extensions chrome://extensions
 1. Ghostery (default to block new, no purple notifications, annoying things off)
