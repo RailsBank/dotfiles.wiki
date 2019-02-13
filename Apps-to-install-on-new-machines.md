@@ -27,3 +27,7 @@
 1. virtualbox
 1. pdftk
 1. intellijIDEA
+
+
+## Microsoft Office Updater
+1. [Microsoft Office AutoUpdate](https://docs.microsoft.com/en-us/officeupdates/release-history-microsoft-autoupdate)
