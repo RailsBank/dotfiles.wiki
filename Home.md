@@ -8,3 +8,6 @@ Welcome to the dotfiles wiki!
 
 2. How to setup a new PC:
    1. https://github.com/RailsBank/dotfiles/wiki/Setup-a-new-Windows-PC
+
+3. How to setup the home/additional site KVM suite:
+  1. https://github.com/RailsBank/dotfiles/wiki/additional-site-kvm-setup
