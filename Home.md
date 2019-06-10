@@ -1,5 +1,8 @@
 Welcome to the dotfiles wiki!
 
+1. Asset Register
+   1. [Asset Register](https://docs.google.com/spreadsheets/d/1WjmNPDybL8gor029F3K5Azm1F5crNayoVAuOh1b43JU/edit#gid=176382785)
+
 1. How to Setup a new Mac:
    1. https://github.com/RailsBank/dotfiles/wiki/Macbook-Setup
    1. https://github.com/RailsBank/dotfiles/wiki/Apps-to-install-on-new-machines
