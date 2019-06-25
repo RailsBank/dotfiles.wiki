@@ -1,5 +1,7 @@
 If the machine is likely to be used by multiple people, it's easiest to create a new `Homebrew` admin user, so others can `sudo su homebrew` and `brew install` that way.
 
+**If the machine will just have one user (apart from the `Railsbank` one), don't bother with the steps of creating a new user.**
+
 TODO: We should probably maintain an aliases/wrapper script to do this (or setuid program)?
 
 Let's get installing though. First time this runs may take some time to download command line tools.
