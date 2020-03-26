@@ -25,13 +25,13 @@ Install apps
   * Windows 7 Admin Tools (slow…)
   * Microsoft Office (or LibreOffice, below)
 
-### TO DO
-  * AntiVirus software that works with SWIFT (fails: Avast, BitDefender)
+
 
 ### From t'internet 
 
 (although check versions online against those in `\\MINISTRY\Software\MMMM-YYYY` directory) 
 
+  * Sophos
   * Chrome
   * Java (32 bits)
   * Java (64 bits)
