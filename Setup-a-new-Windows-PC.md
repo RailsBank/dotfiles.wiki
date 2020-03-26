@@ -1,6 +1,6 @@
 ## Initial Steps
 
-* Install Windows 7 Professional
+* Install Windows 10 Professional
 
 ### Naming Convention
   * Normal machine naming convention (i.e. a Potterverse spell or object if it has a specific function).
